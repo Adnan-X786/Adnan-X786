@@ -1,40 +1,8 @@
 {
   "username": "Adnan-X786",
   "total_contributions": 24,
-  "updated_at": "2026-12-05T00:24:13.504772+00:00",
+  "updated_at": "2026-12-05T23:38:38.448185+00:00",
   "weeks": [
-    {
-      "contributionDays": [
-        {
-          "date": "2025-11-30",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-01",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-02",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-03",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-04",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-05",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-06",
-          "contributionCount": 0
-        }
-      ]
-    },
     {
       "contributionDays": [
         {
@@ -1695,6 +1663,14 @@
         },
         {
           "date": "2026-12-05",
+          "contributionCount": 0
+        }
+      ]
+    },
+    {
+      "contributionDays": [
+        {
+          "date": "2026-12-06",
           "contributionCount": 0
         }
       ]
